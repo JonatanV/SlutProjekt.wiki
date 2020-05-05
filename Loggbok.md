@@ -2,10 +2,15 @@
 
 *  Planeringen är färdig.
 
-# Lektion2 
+# Lektion 2 
 
 * Uppkoppling fungerar kan ansluta till servern
 
 # Lektion 3 
 
 * Kan skriva ett meddelande men inte skicka lite små problem med att komma på hur jag ska få till chatt delen. Oändliga  dialogrutor.
+
+# Lektion 4
+
+* Chatt fungerar och kryptering fungerar.
+* Hade problem i början med intellij men det löste sig
