@@ -14,3 +14,7 @@
 
 * Chatt fungerar och kryptering fungerar.
 * Hade problem i början med intellij men det löste sig
+
+# lektion 5
+* Har inte riktigt fått till något alls
+* Har försökt komma på hur jag ska få själva chatt delen att fungera
