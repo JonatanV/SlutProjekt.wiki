@@ -6,19 +6,11 @@ Har om jag ska vara helt ärlig inte använt några särskilda tekniker eftersom
 
 
 ***
-
-
- 
-
-
-
-
-
 ## Planering
   * Lektion 1
     >Planering och det ska va klart 
   * Lektion 2
-    > Uppkoppling fungerar kan anskuta till servern 
+    > Uppkoppling fungerar kan ansluta till servern 
   * Lektion 3
     > Chattfunktion
   * Lektion 4
@@ -28,5 +20,13 @@ Har om jag ska vara helt ärlig inte använt några särskilda tekniker eftersom
   * Lektion 6
     > GUI
   * Lektion 7
-  > Finslip
+  > Finslipning
 ***
+Eftersom GUI kan va krångligt att hålla på med så tänkte jag att det skulle få en extra lektion för att kunna få till det så bra som möjligt. 
+
+Skulle väl inte påstå jag haft så många positiva erfarenheter med det här projektet förutom att jag lyckades få till uppkopplingen mot varandra och servern och att jag fick till det så att servern tog emot meddelanden men fick ju aldrig iväg de till den/de andra användarna som var anslutna. 
+
+Har desto fler negativa erfarenheter som typ att dekrypteringen inte finns och att hälften av grejerna som skulle bli till aldrig ens blev påbörjade eftersom jag inte jobbade och prokrastinerade 75% av tiden och bad sällan till aldrig om hjälp när jag kört fast och de gånger jag bad om hjälp så fick jag vänta länge tills läraren hade tid men det beror på att man missar "handuppräckningar" i Google meet eftersom man inte kan se eleverna fysiskt räck upp handen det kan även berott på att det bara var många i som behövde hjälp och jag bara va långt bak i kön. Men de flest problem som uppstod berodde på att jag inte använde tiden och att jag inte bad om hjälp när jag kört fast.
+
+Dålig tids användning leder till halvfärdiga projekt har inte så många fler slutsatser att dra av det ät projektet förutom också att be om hjälp när man behöver det. Det finns stora utvecklingsmöjligheter för det här projektet eftersom det aldrig blev riktigt färdigt så till en början kan man lägga till alla delar av planeringen och sedan få de att fungera. Sedan skulle man kunna göra om det från TCP/IP till UDP. Som jag redan nämnt så kan det här projektet vidareutvecklas eftersom det aldrig blev färdigt och som tidigare nämnt så kan det börjas med att få till resten av programmet så att alla delar finns och fungerar. 
+
